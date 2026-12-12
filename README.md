@@ -46,4 +46,4 @@ https://github.com/piotrlinski/allegro-open-mcp-server
 
 ## Kontakt techniczny
 
-E-mail: WPISZ_ADRES_EMAIL
+E-mail: jakub.piekarski01@outlook.com
